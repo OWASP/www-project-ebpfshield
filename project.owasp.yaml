@@ -1,0 +1,19 @@
+audience:
+  - builder
+leaders:
+  - name: Sagar Bhure
+    email: sagar.bhure@owasp.org
+    github: sagarbhure
+level: 2
+name: OWASP eBPFShield
+pitch: A very brief, one-line description of your project
+repositories:
+  - name: www-project-ebpfshield
+    url: https://github.com/OWASP/www-project-ebpfshield
+    description: OWASP Foundation Web Repository
+tags:
+  - ebpf-tag
+  - custom-tag-1
+  - custom-tag-2
+type: documentation
+website: https://owasp.org/www-project-ebpfshield
